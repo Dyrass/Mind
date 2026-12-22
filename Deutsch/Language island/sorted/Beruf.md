@@ -11,6 +11,6 @@
 | Anhang                        |                                         |     |                                       |
 | Betreff                       | subject / matter                        |     |                                       |
 | Beratungsgespräch             | counselling                             |     |                                       |
-| Umgang                        |                                         |     |                                       |
+| Umgang                        | kontact                                 |     |                                       |
 | Erteilung                     | giving                                  |     |                                       |
 | Anstrengend                   | stressful                               |     | Deutsch lernen kann anstrengend sein. |

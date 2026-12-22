@@ -1,20 +1,20 @@
-- helfen 
-- danken
-- gefallen
-- gehören
-- folgen
-- glauben
-- antworten
-- begegnen
-- gratulieren
-- verzeihen
-- fehlen
-- passen
-- schaden
-- nützen
-- vertrauen
-- zustimmen
-- widersprechen
-- gelingen
-- drohen
+- helfen -> to help 
+- danken -> to thank 
+- gefallen -> to like 
+- gehören -> to belong 
+- folgen -> to follow 
+- glauben -> to believe 
+- antworten -> to answer 
+- begegnen -> 
+- gratulieren -> to congratulate 
+- verzeihen -> to forgive 
+- fehlen -> to feel like something is missing 
+- passen -> happen 
+- schaden -> to damage 
+- nützen -> to use 
+- vertrauen -> to trust 
+- zustimmen -> 
+- widersprechen -> to contradict 
+- gelingen -> 
+- drohen -> to threaten 
 - dienen
