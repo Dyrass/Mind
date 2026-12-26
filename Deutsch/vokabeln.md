@@ -1,71 +1,71 @@
 
-| Deutsch                              | English                      | Sätze                                     |
-| ------------------------------------ | ---------------------------- | ----------------------------------------- |
-| genussvoll                           | very enjoyable               | sex ist für mich genussvoll               |
-| daheim                               | at home                      |                                           |
-| Geiz                                 | meanness                     |                                           |
-| nerven sich                          | get on nerves                |                                           |
-| verzichten auf                       | give up on                   | ich verzichte auf Porn .                  |
-| umwelt                               | environment                  | Indien Umwelt ist schon kaputtgegangen    |
-| kostengünstig                        | inexpensive                  |                                           |
-| Fortbewegungsmittel                  | means of transport           |                                           |
-| Überflüssig                          | pointless                    | gestresst zu sein , ist immer überflüssig |
-| ab \| mühen                          | struggle                     |                                           |
-| rückmeldung                          | return msg                   |                                           |
-| begrüßen                             | to greet                     |                                           |
-| freidlich                            | peaceful                     |                                           |
-| mitten                               | middle                       | an/auf                                    |
-| zunächst , zum zweiten , zum dritten | firstly , secondly , thirdly |                                           |
-| langfristig                          | long term                    |                                           |
-| übertriebenes                        | excessive                    |                                           |
-| daurhaft                             | long lasting                 |                                           |
-| Zustand                              | state / condition            |                                           |
-| eklig                                | disgusting                   |                                           |
-| zusammenfassen.                      | to summarise                 |                                           |
-| streich                              | strike / prank               |                                           |
-| verfolgen                            | pursue                       |                                           |
-| berufliche Ziele                     | carrier goals/aspirations    |                                           |
-| heimlich                             | secret                       |                                           |
-| Lebensbedrohlich                     | life threatening             |                                           |
-| Bedrohlich                           | threatening                  |                                           |
-| messen                               | to measure                   |                                           |
-| Untersuchen                          | to examine / test            |                                           |
-| Der Chirurg                          | surgeon                      |                                           |
-| Der Sanitäter                        | first aider                  |                                           |
-| Verletzten                           | hurt / injure                |                                           |
-| die Notaufnahme                      | ER room                      |                                           |
-| Der Blutdruck                        | Blood pressure               |                                           |
-| Ambulanter Person                    | Discharged person            |                                           |
-| geringfügigen                        | minor                        |                                           |
-| mäßigen                              | moderate                     |                                           |
-| beträchtlichen                       | considerable                 |                                           |
-| eindeutig                            | klar                         |                                           |
-| Rasant                               | sehr schnell                 |                                           |
-| vorteilhaft                          | advantageous                 | -haft  ->> -ous                           |
-| passende                             | eignen / fitting / suitable  | un                                        |
-| adäquate                             | sufficient                   |                                           |
-| Banal                                |                              |                                           |
-| gravierend                           | serious / ernst / stark      |                                           |
-| seltene                              | rare                         |                                           |
-| gängig                               | üblich  / normal             |                                           |
-| wichtig                              | maßgeblich                   |                                           |
-| sicher                               | zuverlässig                  |                                           |
-| verschieden                          | unterschiedlich              |                                           |
-| genau                                | akribish                     |                                           |
-| falsch                               | fehlerhaft                   |                                           |
-| kompliziert                          | mühsam                       |                                           |
-| schwach                              | minimal                      |                                           |
-| ein bisschen                         | minimal                      |                                           |
-| besonders                            | spezifisch                   |                                           |
-| einfach                              | unkompliziert                |                                           |
-| schwer                               | schwerwiegend                |                                           |
-| überflüssig                          | unnötig                      |                                           |
-| machbar                              | möglich                      |                                           |
-| unbekannt                            | anonym                       |                                           |
-| Sperrig                              | bulky                        |                                           |
-| nachhaltig                           | lasting                      |                                           |
-| herstellen                           | produce                      |                                           |
-|                                      |                              |                                           |
+| Deutsch                              | English                      | Sätze                                              |
+| ------------------------------------ | ---------------------------- | -------------------------------------------------- |
+| genussvoll                           | very enjoyable               | sex ist für mich genussvoll                        |
+| daheim                               | at home                      |                                                    |
+| Geiz                                 | meanness                     | Meine Mutter ist zu Geiz gegen mich.               |
+| nerven sich                          | get on nerves                |                                                    |
+| verzichten auf                       | give up on                   | ich verzichte auf Porn .                           |
+| umwelt                               | environment                  | Indien Umwelt ist schon kaputtgegangen             |
+| kostengünstig                        | inexpensive                  | All Dinge sind kostengünstig , wann man reich ist. |
+| Fortbewegungsmittel                  | means of transport           |                                                    |
+| Überflüssig                          | pointless                    | gestresst zu sein , ist immer überflüssig          |
+| ab \| mühen                          | struggle                     |                                                    |
+| rückmeldung                          | return msg                   | Ich habe deine Rückmeldung erhaltet/bekommen.      |
+| begrüßen                             | to greet                     | ich begrüß dir .                                   |
+| freidlich                            | peaceful                     |                                                    |
+| mitten                               | middle                       | an/auf                                             |
+| zunächst , zum zweiten , zum dritten | firstly , secondly , thirdly |                                                    |
+| langfristig                          | long term                    |                                                    |
+| übertriebenes                        | excessive                    |                                                    |
+| daurhaft                             | long lasting                 |                                                    |
+| Zustand                              | state / condition            |                                                    |
+| eklig                                | disgusting                   |                                                    |
+| zusammenfassen.                      | to summarise                 |                                                    |
+| streich                              | strike / prank               |                                                    |
+| verfolgen                            | pursue                       |                                                    |
+| berufliche Ziele                     | carrier goals/aspirations    |                                                    |
+| heimlich                             | secret                       |                                                    |
+| Lebensbedrohlich                     | life threatening             |                                                    |
+| Bedrohlich                           | threatening                  |                                                    |
+| messen                               | to measure                   |                                                    |
+| Untersuchen                          | to examine / test            |                                                    |
+| Der Chirurg                          | surgeon                      |                                                    |
+| Der Sanitäter                        | first aider                  |                                                    |
+| Verletzten                           | hurt / injure                |                                                    |
+| die Notaufnahme                      | ER room                      |                                                    |
+| Der Blutdruck                        | Blood pressure               |                                                    |
+| Ambulanter Person                    | Discharged person            |                                                    |
+| geringfügigen                        | minor                        |                                                    |
+| mäßigen                              | moderate                     |                                                    |
+| beträchtlichen                       | considerable                 |                                                    |
+| eindeutig                            | klar                         |                                                    |
+| Rasant                               | sehr schnell                 |                                                    |
+| vorteilhaft                          | advantageous                 | -haft  ->> -ous                                    |
+| passende                             | eignen / fitting / suitable  | un                                                 |
+| adäquate                             | sufficient                   |                                                    |
+| Banal                                |                              |                                                    |
+| gravierend                           | serious / ernst / stark      |                                                    |
+| seltene                              | rare                         |                                                    |
+| gängig                               | üblich  / normal             |                                                    |
+| wichtig                              | maßgeblich                   |                                                    |
+| sicher                               | zuverlässig                  |                                                    |
+| verschieden                          | unterschiedlich              |                                                    |
+| genau                                | akribish                     |                                                    |
+| falsch                               | fehlerhaft                   |                                                    |
+| kompliziert                          | mühsam                       |                                                    |
+| schwach                              | minimal                      |                                                    |
+| ein bisschen                         | minimal                      |                                                    |
+| besonders                            | spezifisch                   |                                                    |
+| einfach                              | unkompliziert                |                                                    |
+| schwer                               | schwerwiegend                |                                                    |
+| überflüssig                          | unnötig                      |                                                    |
+| machbar                              | möglich                      |                                                    |
+| unbekannt                            | anonym                       |                                                    |
+| Sperrig                              | bulky                        |                                                    |
+| nachhaltig                           | lasting                      |                                                    |
+| herstellen                           | produce                      |                                                    |
+|                                      |                              |                                                    |
 
 | #   | German                                  | English                       |                                                                           |
 | --- | --------------------------------------- | ----------------------------- | ------------------------------------------------------------------------- |
