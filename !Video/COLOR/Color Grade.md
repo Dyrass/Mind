@@ -1,7 +1,7 @@
-1. Noise Reduction 
+1. Noise Reduction.
    gives clean footage for grading
    Chroma - color noise, luma - luminance noise
-2. Spatial Noise Reduction
+2. Spatial Noise Reduction.
    " Do these pixels look weird compared to their neighbors? "
    Radius -- How far Resolve looks around each pixel.
    can make everything plastic and Ai looking , Smearing etc
