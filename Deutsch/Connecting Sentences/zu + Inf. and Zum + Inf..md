@@ -11,3 +11,14 @@ _Means **without doing** + verb_
 ## anstatt / statt....zu + infinitive
 _Means **instead of doing** + verb_
 > _Sie spielt, anstatt zu lernen._  =>  She plays instead of studying.
+
+---
+
+`Wenn + Subject + Verb` → `Zum + Infinitiv (capitalized)`
+
+|Wenn|Zum|
+|---|---|
+|Wenn ich koche|Zum Kochen|
+|Wenn ich schlafe|Zum Schlafen|
+|Wenn ich schwimme|Zum Schwimmen|
+|Wenn ich lese|Zum Lesen|

@@ -1,5 +1,5 @@
 ich werde dich bestimmt lassen , mich zu ficken.
-> in the last part of this sentence [[zu + Infinitive]] is used .
+> in the last part of this sentence [[zu + Inf. and Zum + Inf.]] is used .
 ## Meaning (bedeutet):
 1. will be + Verb
 2. will + verb
