@@ -10,3 +10,8 @@
 | für                      |          <center>for </center>          |                                                    |
 | seit + D / immer präsens |                  since                  |                                                    |
 |                          |                                         |                                                    |
+Lisa singt, während sie duscht.
+Sie singt beim Duschen .
+
+beim + Infinitive => jab kuch ho rha ho. (während)
+zum + infinitive. => jab kuch karn ho. 
